@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Minimal espresso machines</title>
-<meta name="description" content="26 espresso machines that look calm on a counter, from €150 to €6,000, with three picks and a sortable shelf.">
+<meta name="description" content="24 espresso machines that look calm on a counter, from €150 to €6,000, with three picks and a sortable shelf.">
 <meta property="og:title" content="Minimal espresso machines">
-<meta property="og:description" content="26 machines that look calm on a counter, from €150 to €6,000. Three I’d buy first, then the full shelf.">
+<meta property="og:description" content="24 machines that look calm on a counter, from €150 to €6,000. Three I’d buy first, then the full shelf.">
 <meta property="og:type" content="website">
 <meta property="og:image" content="https://dominikklis.github.io/espresso-machines/og.jpg">
 <meta property="og:image:width" content="1200">
@@ -159,7 +159,7 @@
   <header class="mast" id="intro">
     <h1>Minimal espresso machines</h1>
     <div class="lede">
-      <p>26 machines that look calm on a counter, from €150 to €6,000. Three I’d buy first, then the full shelf. Prices are rough European street prices and change often.</p>
+      <p>24 machines that look calm on a counter, from €150 to €6,000. Three I’d buy first, then the full shelf. Prices are rough European street prices and change often.</p>
       <div class="key" aria-hidden="true"><span class="rate"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></span> how minimal it looks, out of 5</div>
     </div>
   </header>
@@ -192,10 +192,8 @@ window.ESPRESSO = (() => {
 const machines = [
   { id:"bambino", tint:"#DCE6EE", url:"https://www.breville.com/en-us/product/bes500", img:"bambino.webp", maker:"Sage / Breville", name:"Bambino Plus", price:380, style:"box", minimal:4, milk:true, grinder:false, line:"Tiny footprint, three buttons, and an automatic milk wand. The best entry point." },
   { id:"gaggia", tint:"#E8E1D6", url:"https://www.gaggia.com/manual-machines/new-classic-e24/", img:"gaggia.webp", maker:"Gaggia", name:"Classic Evo Pro", price:450, style:"box", minimal:3, milk:true, grinder:false, line:"A brushed-steel cube unchanged for decades. Cheap, easy to repair, easy to mod." },
-  { id:"robot", tint:"#CFE6DA", url:"https://prima-coffee.com/equipment/cafelat/robot-barista-green-cafel-pp", img:"robot.webp", maker:"Cafelat", name:"Robot", price:350, style:"manual", minimal:4, milk:false, grinder:false, line:"A sculptural lever press with no power at all. Boil the water separately." },
   { id:"ninja", tint:"#E4E2DE", url:"https://www.abt.com/Ninja-Luxe-Cafe-Premier-3-in-1-Espresso-Drip-Coffee-Cold-Brew-Maker-in-Stainless-Steel-ES601/p/230091.html", img:"ninja.webp", maker:"Ninja", name:"Luxe Café", price:600, style:"allinone", minimal:2, milk:true, grinder:true, line:"Grinder, brewer and milk in one box. Fewest things on the counter, busiest front." },
   { id:"smeg", tint:"#F5E3B8", url:"https://www.smeg.com/products/ECF02CREU", img:"smeg.webp", maker:"Smeg", name:"ECF02", price:550, style:"retro", minimal:4, milk:true, grinder:false, line:"Soft retro curves in matte colours. Style first; the coffee is fine, not great." },
-  { id:"flair", tint:"#DCE3EA", url:"https://flairespresso.com/product/flair-58-plus", img:"flair.webp", maker:"Flair", name:"58 Plus 2", price:600, style:"manual", minimal:4, milk:false, grinder:false, line:"A minimal lever on a stand with a heated group. Excellent shots, no steam." },
   { id:"profitecgo", tint:"#F2D8CC", url:"https://www.profitec-espresso.com/en/products/go-2-0", img:"profitecgo.webp", maker:"Profitec", name:"Go 2.0", price:850, style:"box", minimal:5, milk:true, grinder:false, line:"A flat-fronted box in matte colours with PID and a shot timer. The most look for the money.", pick:"Best value" },
   { id:"demi", boost:true, tint:"#E6E1F0", url:"https://www.surlatable.com/product/terra-kaffe-demi-automatic-espresso-machine/10384949", img:"demi.webp", maker:"Terra Kaffe", name:"Demi", price:null, style:"allinone", minimal:5, milk:true, grinder:true, line:"Compact fully automatic with a very clean face. Mostly sold in the US." },
   { id:"ascaso", tint:"#F5E9C9", url:"https://www.coffeecircle.com/en/p/ascaso-steel-duo-pid", img:"ascaso.webp", maker:"Ascaso", name:"Steel Duo PID", price:1100, style:"box", minimal:5, milk:true, grinder:false, line:"Plain steel or matte colour, almost no controls, hot in about a minute. Real espresso, quiet look.", pick:"Top pick" },
@@ -217,7 +215,7 @@ const machines = [
   { id:"silviaprox", tint:"#E2E4E6", url:"https://www.ranciliogroup.com/rancilio/silvia-pro-x/", img:"silviaprox.webp", maker:"Rancilio", name:"Silvia Pro X", price:1900, style:"box", minimal:3, milk:true, grinder:false, line:"Plain stainless box with dual boilers, built like café gear. Utilitarian rather than pretty." },
   { id:"tk02", boost:true, tint:"#E8E4DC", url:"https://www.terrakaffe.com/products/tk-02", img:"tk02.webp", maker:"Terra Kaffe", name:"TK-02", price:null, usd:1995, style:"allinone", minimal:4, milk:true, grinder:true, line:"The Demi’s bigger sibling: a plain white or black box with one touchscreen and a milk carafe. US-only (120 V); body is mostly plastic." },
 ];
-const styles = [["all","All"],["box","Modern box"],["retro","Retro"],["manual","Manual"],["allinone","With grinder"],["tech","Tech"],["splurge","Splurge"]];
+const styles = [["all","All"],["box","Modern box"],["retro","Retro"],["allinone","With grinder"],["tech","Tech"],["splurge","Splurge"]];
 const fmt = new Intl.NumberFormat("en-IE", { style:"currency", currency:"EUR", maximumFractionDigits:0 });
 const esc = v => String(v).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const priceOf = m => m.price ?? (m.usd ? m.usd * 0.95 : 1e9);
