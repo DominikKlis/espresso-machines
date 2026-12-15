@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Minimal espresso machines</title>
-<meta name="description" content="24 espresso machines that look calm on a counter, from €150 to €6,000, with three picks and a sortable shelf.">
+<meta name="description" content="24 espresso machines that look calm on a counter, from €150 to €6,000, with four picks and a sortable shelf.">
 <meta property="og:title" content="Minimal espresso machines">
-<meta property="og:description" content="24 machines that look calm on a counter, from €150 to €6,000. Three I’d buy first, then the full shelf.">
+<meta property="og:description" content="24 machines that look calm on a counter, from €150 to €6,000. Four I’d buy first, then the full shelf.">
 <meta property="og:type" content="website">
 <meta property="og:image" content="https://dominikklis.github.io/espresso-machines/og.jpg">
 <meta property="og:image:width" content="1200">
@@ -104,10 +104,10 @@
   .picks .name { font-size: clamp(26px, 2.6vw, 34px); }
   .picks .line { font-size: 16px; max-width: 42ch; }
   @media (min-width: 760px) {
-    .picks .shelf { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    .picks .shelf { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     .picks .shot { --tile-ar: 1 / 1; --px: 12cqw; --pt: 14cqh; }
   }
-  @media (min-width: 1100px) { .picks .shot { --tile-ar: 10 / 9; } }
+  @media (min-width: 1100px) { .picks .shelf { grid-template-columns: repeat(4, minmax(0, 1fr)); } .picks .shot { --tile-ar: 4 / 5; } .picks .name { font-size: clamp(24px, 2vw, 30px); } }
 
   .all { margin-top: clamp(64px, 8vw, 112px); }
   .all .shelf { grid-template-columns: repeat(2, minmax(0, 1fr)); }
@@ -159,7 +159,7 @@
   <header class="mast" id="intro">
     <h1>Minimal espresso machines</h1>
     <div class="lede">
-      <p>24 machines that look calm on a counter, from €150 to €6,000. Three I’d buy first, then the full shelf. Prices are rough European street prices and change often.</p>
+      <p>24 machines that look calm on a counter, from €150 to €6,000. Four I’d buy first, then the full shelf. Prices are rough European street prices and change often.</p>
       <div class="key" aria-hidden="true"><span class="rate"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></span> how minimal it looks, out of 5</div>
     </div>
   </header>
@@ -194,9 +194,9 @@ const machines = [
   { id:"gaggia", tint:"#E8E1D6", url:"https://www.gaggia.com/manual-machines/new-classic-e24/", img:"gaggia.webp", maker:"Gaggia", name:"Classic Evo Pro", price:450, style:"box", minimal:3, milk:true, grinder:false, line:"A brushed-steel cube unchanged for decades. Cheap, easy to repair, easy to mod." },
   { id:"ninja", tint:"#E4E2DE", url:"https://www.abt.com/Ninja-Luxe-Cafe-Premier-3-in-1-Espresso-Drip-Coffee-Cold-Brew-Maker-in-Stainless-Steel-ES601/p/230091.html", img:"ninja.webp", maker:"Ninja", name:"Luxe Café", price:600, style:"allinone", minimal:2, milk:true, grinder:true, line:"Grinder, brewer and milk in one box. Fewest things on the counter, busiest front." },
   { id:"smeg", tint:"#F5E3B8", url:"https://www.smeg.com/products/ECF02CREU", img:"smeg.webp", maker:"Smeg", name:"ECF02", price:550, style:"retro", minimal:4, milk:true, grinder:false, line:"Soft retro curves in matte colours. Style first; the coffee is fine, not great." },
-  { id:"profitecgo", tint:"#F2D8CC", url:"https://www.profitec-espresso.com/en/products/go-2-0", img:"profitecgo.webp", maker:"Profitec", name:"Go 2.0", price:850, style:"box", minimal:5, milk:true, grinder:false, line:"A flat-fronted box in matte colours with PID and a shot timer. The most look for the money.", pick:"Best value" },
-  { id:"demi", boost:true, tint:"#E6E1F0", url:"https://www.surlatable.com/product/terra-kaffe-demi-automatic-espresso-machine/10384949", img:"demi.webp", maker:"Terra Kaffe", name:"Demi", price:null, style:"allinone", minimal:5, milk:true, grinder:true, line:"Compact fully automatic with a very clean face. Mostly sold in the US." },
-  { id:"ascaso", tint:"#F5E9C9", url:"https://www.coffeecircle.com/en/p/ascaso-steel-duo-pid", img:"ascaso.webp", maker:"Ascaso", name:"Steel Duo PID", price:1100, style:"box", minimal:5, milk:true, grinder:false, line:"Plain steel or matte colour, almost no controls, hot in about a minute. Real espresso, quiet look.", pick:"Top pick" },
+  { id:"profitecgo", tint:"#F2D8CC", url:"https://www.profitec-espresso.com/en/products/go-2-0", img:"profitecgo.webp", maker:"Profitec", name:"Go 2.0", price:850, style:"box", minimal:5, milk:true, grinder:false, line:"A flat-fronted box in matte colours with PID and a shot timer. The most look for the money." },
+  { id:"demi", tint:"#E6E1F0", url:"https://www.surlatable.com/product/terra-kaffe-demi-automatic-espresso-machine/10384949", img:"demi.webp", maker:"Terra Kaffe", name:"Demi", price:null, style:"allinone", minimal:5, milk:true, grinder:true, line:"Compact fully automatic with a very clean face. Mostly sold in the US.", pick:"Smallest all-in-one" },
+  { id:"ascaso", tint:"#F5E9C9", url:"https://www.coffeecircle.com/en/p/ascaso-steel-duo-pid", img:"ascaso.webp", maker:"Ascaso", name:"Steel Duo PID", price:1100, style:"box", minimal:5, milk:true, grinder:false, line:"Plain steel or matte colour, almost no controls, hot in about a minute. Real espresso, quiet look." },
   { id:"zuriga", tint:"#D6E4D3", url:"https://zuriga.com/de/de/products/zeeu402/zuriga-e2", img:"zuriga.webp", maker:"Zuriga", name:"E2", price:1300, style:"box", minimal:5, milk:true, grinder:false, line:"Swiss, brushed aluminium, hardly a visible control. A design object that pulls good shots.", pick:"Most beautiful" },
   { id:"rocket", tint:"#E9DCCF", url:"https://rocket-espresso.com/products/domestic-models/appartamento", img:"rocket.webp", maker:"Rocket", name:"Appartamento Serie Nera", price:1300, style:"box", minimal:3, milk:true, grinder:false, line:"Classic Italian shape in all black. Calmer than chrome, still traditional." },
   { id:"elizabeth", tint:"#DCE6EE", url:"https://www.lelit.com/en-us/product/pesel01", img:"elizabeth.webp", maker:"Lelit", name:"Elizabeth", price:1500, style:"box", minimal:4, milk:true, grinder:false, line:"Slim dual boiler with one small display. Brew and steam at the same time." },
@@ -205,7 +205,7 @@ const machines = [
   { id:"micra", tint:"#F3D6CE", url:"https://home.lamarzoccousa.com/product/linea-micra", img:"micra.webp", maker:"La Marzocco", name:"Linea Micra", price:3500, style:"splurge", minimal:5, milk:true, grinder:false, line:"The café icon shrunk to home size, in many colours. Expensive and gorgeous." },
   { id:"decent", tint:"#D9E2EC", url:"https://www.decentespresso.com/de1pro", img:"decent.webp", maker:"Decent", name:"DE1", price:3500, style:"tech", minimal:4, milk:true, grinder:false, line:"A low, flat machine run from a tablet. Every shot logged and graphed." },
   { id:"lineamini", tint:"#E8D8CC", url:"https://home.lamarzoccousa.com/product/linea-mini", img:"lineamini.webp", maker:"La Marzocco", name:"Linea Mini", price:6000, style:"splurge", minimal:4, milk:true, grinder:false, line:"Full café machine at home scale. Heavy, iconic, built to last decades." },
-  { id:"dedica", tint:"#E5E2DD", url:"https://www.delonghi.com/de-de/p/dedica-siebtragermaschinen-dedica-style-siebtragermaschine-ec685.bk/EC685.BK+EX%3A4.html", img:"dedica.webp", maker:"De’Longhi", name:"Dedica Style", price:150, style:"box", minimal:4, milk:true, grinder:false, line:"Only 15 cm wide, in plain black or steel. The cheapest way to get a quiet-looking machine." },
+  { id:"dedica", tint:"#E5E2DD", url:"https://www.delonghi.com/de-de/p/dedica-siebtragermaschinen-dedica-style-siebtragermaschine-ec685.bk/EC685.BK+EX%3A4.html", img:"dedica.webp", maker:"De’Longhi", name:"Dedica Style", price:150, style:"box", minimal:4, milk:true, grinder:false, line:"Only 15 cm wide, in plain black or steel. The cheapest way to get a quiet-looking machine.", pick:"Best value" },
   { id:"baristina", tint:"#DDE5DA", url:"https://www.philips.de/c-p/BAR300_60/baristina-espressomaschine", img:"baristina.webp", maker:"Philips", name:"Baristina", price:300, style:"allinone", minimal:5, milk:false, grinder:true, line:"Grinds, tamps and brews in one swipe of the handle. Tiny and calm, but it makes a lighter, simpler espresso." },
   { id:"dream", tint:"#F6E3BF", url:"https://ascaso.com/en/dream/", img:"dream.webp", maker:"Ascaso", name:"Dream PID", price:550, style:"retro", minimal:4, milk:true, grinder:false, line:"Soft 1950s curves in pastel or matte colours, with temperature control inside. A sibling of the Steel Duo." },
   { id:"fellow", tint:"#E2E0DA", url:"https://fellowproducts.com/products/espresso-series-1", img:"fellow.webp", maker:"Fellow", name:"Espresso Series 1", price:1500, style:"tech", minimal:5, milk:true, grinder:false, line:"Fellow’s first espresso machine: matte, rounded, one small screen. Reviewers love the design; a few report early quirks." },
@@ -213,7 +213,7 @@ const machines = [
   { id:"puristika", tint:"#D8E2E6", url:"https://www.ecm.de/produkte/puristika/", img:"puristika.webp", maker:"ECM", name:"Puristika", price:1400, style:"box", minimal:5, milk:false, grinder:false, line:"Espresso only: no steam wand, just a slim body and a pressure knob. The glass jar in the photo is its separate water tank." },
   { id:"meraki", tint:"#E9E3D7", url:"https://merakitech.com/de-eu/products/meraki-espresso-machine", img:"meraki.webp", maker:"Meraki", name:"Meraki", price:1800, style:"allinone", minimal:4, milk:true, grinder:true, line:"Dual boiler with a built-in grinder and scale, in one tidy block. Grinder struggles with light roasts." },
   { id:"silviaprox", tint:"#E2E4E6", url:"https://www.ranciliogroup.com/rancilio/silvia-pro-x/", img:"silviaprox.webp", maker:"Rancilio", name:"Silvia Pro X", price:1900, style:"box", minimal:3, milk:true, grinder:false, line:"Plain stainless box with dual boilers, built like café gear. Utilitarian rather than pretty." },
-  { id:"tk02", boost:true, tint:"#E8E4DC", url:"https://www.terrakaffe.com/products/tk-02", img:"tk02.webp", maker:"Terra Kaffe", name:"TK-02", price:null, usd:1995, style:"allinone", minimal:4, milk:true, grinder:true, line:"The Demi’s bigger sibling: a plain white or black box with one touchscreen and a milk carafe. US-only (120 V); body is mostly plastic." },
+  { id:"tk02", tint:"#E8E4DC", url:"https://www.terrakaffe.com/products/tk-02", img:"tk02.webp", maker:"Terra Kaffe", name:"TK-02", price:null, usd:1995, style:"allinone", minimal:4, milk:true, grinder:true, line:"The Demi’s bigger sibling: a plain white or black box with one touchscreen and a milk carafe. US-only (120 V); body is mostly plastic.", pick:"Best all-in-one" },
 ];
 const styles = [["all","All"],["box","Modern box"],["retro","Retro"],["allinone","With grinder"],["tech","Tech"],["splurge","Splurge"]];
 const fmt = new Intl.NumberFormat("en-IE", { style:"currency", currency:"EUR", maximumFractionDigits:0 });
@@ -222,7 +222,7 @@ const priceOf = m => m.price ?? (m.usd ? m.usd * 0.95 : 1e9);
 const priceLabel = m => m.price ? "~" + fmt.format(m.price) : m.usd ? "~$" + m.usd.toLocaleString("en-US") + ", US only" : "US only";
 const sorted = (filter, sort) => machines
   .filter(m => filter === "all" || m.style === filter)
-  .sort((a,b) => sort === "price" ? priceOf(a) - priceOf(b) : !!b.pick - !!a.pick || !!b.boost - !!a.boost || b.minimal - a.minimal || priceOf(a) - priceOf(b));
+  .sort((a,b) => sort === "price" ? priceOf(a) - priceOf(b) : !!b.pick - !!a.pick || b.minimal - a.minimal || priceOf(a) - priceOf(b));
 return { machines, styles, esc, priceLabel, sorted };
 })();
 
@@ -265,7 +265,7 @@ const rate = n => `<span class="rate" role="img" aria-label="Minimal: ${n} of 5"
 
 const item = (m, eager) => `
   <a class="item" href="${esc(m.url)}" target="_blank" rel="noopener" id="m-${esc(m.id)}">
-    <div class="shot"><div class="fig" style="${figVars(m)}"><img src="${IMG}${esc(m.img)}" alt="" decoding="async"${eager ? (m.id === "ascaso" ? ' fetchpriority="high"' : "") : ' loading="lazy"'}></div></div>
+    <div class="shot"><div class="fig" style="${figVars(m)}"><img src="${IMG}${esc(m.img)}" alt="" decoding="async"${eager ? (m.id === "zuriga" ? ' fetchpriority="high"' : "") : ' loading="lazy"'}></div></div>
     <div class="body">
       ${m.pick ? `<span class="label">${esc(m.pick)}</span>` : ""}
       <h3 class="name" translate="no">${esc(m.name)}</h3>
@@ -280,7 +280,7 @@ const item = (m, eager) => `
   </a>`;
 
 document.getElementById("pick-list").innerHTML =
-  ["ascaso", "zuriga", "profitecgo"].map(id => item(machines.find(m => m.id === id), true)).join("");
+  ["zuriga", "tk02", "demi", "dedica"].map(id => item(machines.find(m => m.id === id), true)).join("");
 
 filtersEl.innerHTML = styles.map(([k, l]) => `<button type="button" data-filter="${k}">${l}</button>`).join("");
 filtersEl.addEventListener("click", e => {
